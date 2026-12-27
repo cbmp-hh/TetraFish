@@ -1,5 +1,5 @@
 package tetrafish
 
-fun main(args: Array<String>) {
-
+fun main() {
+    println("TetraFish 0.1.0")
 }

@@ -1,4 +1,4 @@
-package tetrafish.model;
+package tetrafish.model
 
-public class Piece {
+class Piece {
 }
