@@ -1,2 +1,2 @@
-# tetrafish
+# TetraFish
 cool tetris bot

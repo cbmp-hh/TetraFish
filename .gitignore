@@ -45,3 +45,6 @@ bin/
 
 ### VS Code ###
 .vscode/
+
+### sembii ###
+AGENTS.md
